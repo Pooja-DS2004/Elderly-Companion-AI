@@ -1,0 +1,7 @@
+{
+  "name": "Elderly Care Companion",
+  "description": "A gentle and patient AI assistant designed specifically for elderly users, providing friendly conversation, daily reminders, and emotional support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
